@@ -1,0 +1,18 @@
+[
+  {
+    "id": "es57ynye8mqv2zvyx",
+    "name": "Admin Portal",
+    "email": "admin@portal.com",
+    "password": "$2a$10$O7XTYYCAyeVSoJxsfMsAOe6m8SvPS/YSMOAC1Fh7hROnH4yVahmfS",
+    "phone": "",
+    "profession": "Startup Founder",
+    "organization": "ProjectNest HQ",
+    "skills": "React, Node.js, Tailwind, System Architecture",
+    "experience": "5 years full-stack lead",
+    "profilePicture": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150",
+    "bio": "Lead architect for the ProjectNest SaaS workspace.",
+    "role": "Admin",
+    "createdAt": "2026-06-26T15:23:55.929Z",
+    "updatedAt": "2026-06-26T15:23:55.929Z"
+  }
+]
